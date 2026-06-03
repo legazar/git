@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section{
+    color: rgb(7, 173, 118);
+    background-color: rgb(35, 207, 92);
+    width: 50vw;
+    height: 5vh;
+}
